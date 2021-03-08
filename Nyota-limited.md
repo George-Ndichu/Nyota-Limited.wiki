@@ -1,0 +1,1 @@
+<a data-flickr-embed="true" href="https://www.flickr.com/photos/191604772@N03/albums/72157718568130567" title="Nyota "><img src="https://live.staticflickr.com/65535/51015263422_a83f234ebc_z.jpg" width="640" height="480" alt="Nyota "></a>
